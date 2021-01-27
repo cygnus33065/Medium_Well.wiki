@@ -16,15 +16,8 @@
 ## Commenting on Stories
 * Must be logged in to post comment
 * Comment icon is always visible but prompts to sign up/log in if not
-## Productions
-Brief explanation of what the app is and does
-How to start development environment
-Technologies used
-Link to live site
-Link to Wiki docs
-Discussion of two features that show off the team's technical abilities
-Discussion of both challenges faced and the way the team solved them
-Code snippets to highlight the best code
+
+## Follows and Feed 
 * Reply to other users
 * Add likes to comments
 
