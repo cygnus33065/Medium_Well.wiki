@@ -16,12 +16,16 @@
 * Comment icon is always visible but prompts to sign up/log in if not
 * Reply to other users
 * Add likes to comments
-* Comment form with ability to sumbit and comment is live added to page
+
+## Likes
+* Funny icon - maybe a spatula
+* like a comment 
+* Comment form with ability to submit and comment is live added to page
   * display comments simply under each article. Bonus: make it pretty
 ## Follows and Feed
 * Log in page/form
 * create new account page 
 * follow other user's likes and display them 
-* funny like button icon
+
 
 
