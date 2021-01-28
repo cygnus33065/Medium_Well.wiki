@@ -66,10 +66,10 @@
    * The user nav links will be located in our header near the top of the page 
    * User nav links also found in footer including logout. 
 # Stories
-## As an authorized user I want to see all of the stories in one place and with minimal navigation 
-      *  
-      *  " " " how do I see the full story that I would like to read? 
-      * 
+## As an authorized I want to be able to access the stories so I can read the content  
+      * How do I access a larger selection of stories? 
+      * How do I see the full story that I would like to read? 
+      * How do I share a story a story so other people who follo
       *
 # Comments
 
