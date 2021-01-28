@@ -44,8 +44,34 @@
 * What happens when a demo user tries to leave a comment? 
   * Display a message that only registered users can leave a comment 
 * What happens when a demo user clicks the 'like' button?
-  * The like will register, demo user has 'like' permissions (bonus: reset demo user likes at end of session. If we end up tracking likes by user instead of just aggregate likes)
-*
+  * The like will register, demo user has 'like' permissions 
+# Logout
+     * Where is the user redirected when they click 'logout'
+     * How will the user log out? 
+     * where is the logout link/button(s) located? 
+     * what happens to session data when someone logs out? 
+     * Will user login persist after the window is closed/navigated away from? 
+
+
+* Will user login persist after the window is closed/navigated away from?
+   * If we are using session-based auth, user will be automatically logged out. 
+* Where is the user redirected when they click 'logout'
+  * The user is redirected to either the unauth user home page. 
+* What happens to session data when someone logs out? 
+   * When the user logs out, the session data is 'cleared' and when the user returns to the page, they are logged out. 
+* How will the user log out? 
+  * When the user clicks the logout button, a confirmation message will be displayed with an option to yes log out or no stay logged in 
+* Where is the logout link/button(s) located?
+   * The logout button will replace the signin button if a user is already logged in
+   * The user nav links will be located in our header near the top of the page 
+   * User nav links also found in footer including logout. 
+# Stories
+## As an authorized user I want to see all of the stories in one place and with minimal navigation 
+      *  
+      *  " " " how do I see the full story that I would like to read? 
+      * 
+      *
+# Comments
 
 
   
