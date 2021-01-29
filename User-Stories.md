@@ -79,10 +79,20 @@
   * If the link to the story is displayed as a 'preview', there is an active read more link pointed toward full article
 * How do I share a story a story so other people who follow me can see it too?
   * The user must scroll to the bottom of the article so they must 'read' it before promoting it 
-* Where does a single store display? 
+* Where does a single story display? 
   * Full stories on displayed on individual dedicated pages 
 
-
+# Likes 
+## As an authorized user I would like to show appreciation for the content 
+      * How is the number of likes going to persist across users and sessions? 
+      * What kind of request is made when a like button is clicked and where does it point? 
+      * Will the like button change in appearance after it has been clicked? 
+      * How do I see how many likes the post has? 
+      * Can I dislike? 
+      * Will likes/popularity have impact on placement of story within main page/rest of site? 
+      * Can I unlike?
+      * Where will others see stories I have liked? 
+      * Can others see my liked stories? 
 
 # Comments
 
