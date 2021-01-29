@@ -69,8 +69,21 @@
 ## As an authorized I want to be able to access the stories so I can read the content  
       * How do I access a larger selection of stories? 
       * How do I see the full story that I would like to read? 
-      * How do I share a story a story so other people who follo
-      *
+      * How do I share a story a story so other people who follow me can see it too?
+      * Where does a single story display? 
+* How do I access a larger selection of stories? 
+  * When the user reaches the end of articles displayed, additional articles display below the existing
+  * The user can click nav buttons to story categories such as 'today, recommended, most liked'
+* How do I see the full story that I would like to read? 
+  * Clicking on the title or article snippet/img and redirect to a page displaying the full article 
+  * If the link to the story is displayed as a 'preview', there is an active read more link pointed toward full article
+* How do I share a story a story so other people who follow me can see it too?
+  * The user must scroll to the bottom of the article so they must 'read' it before promoting it 
+* Where does a single store display? 
+  * Full stories on displayed on individual dedicated pages 
+
+
+
 # Comments
 
 
