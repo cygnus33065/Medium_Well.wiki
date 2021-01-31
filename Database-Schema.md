@@ -7,8 +7,9 @@
 | `email` | varchar | not null, unique      |
 | `hashedPassword` | varchar | not Null|
 
-* `id` `hasMany` users.id through `followers`
+* Sequelize `belongsTo` `Comments` association
 * Sequelize `belongsToMany` `users` through `followers` as `followerId` association
+* Sequelize `belongsToMany` `Stories` through `userLikedStories` as `userId` association
 
 # `STORIES`
 
@@ -23,7 +24,7 @@
 | `storyLikes`| Integer | not null|
 | `imgLink`| varchar | allow null|
 
-* Sequelize `hasMany` `Comments` association
+* Sequelize `belongsTo` `Comments` association
 * Sequelize `belongsToMany` `Users` through `userLikedStories` as `storyId` association
 * Sequelize `belongsToMany` `Categories` through `storyCategories` as `storyId` association
 
@@ -46,7 +47,7 @@
 | `id` | Integer | pk, not null |
 | `name` | varchar | not null |
 
-Sequelize `belongsToMany` `Stories` through `storyCategories` as `categoryId` association
+* Sequelize `belongsToMany` `Stories` through `storyCategories` as `categoryId` association
 
 # `USERLIKEDSTORIES`
 
