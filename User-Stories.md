@@ -94,7 +94,77 @@
       * Where will others see stories I have liked? 
       * Can others see my liked stories? 
 
+* How is the number of likes going to persist across users and sessions? 
+  * Saving number of likes in database
+* What kind of request is made when a like button is clicked and where does it point? 
+  * POST /stories/:id/likes/like
+* What happens to the like button after it is  clicked? 
+  * like button 'fills in', DB like count increments, display like-count increments.
+* How do I see how many likes the post has? 
+  * number of likes is displayed next to like icon
+* Can I dislike? 
+  * No, for now. 
+* Will likes/popularity have impact on placement of story within main page/rest of site?
+  * Yes, posts will be accessible ordered by likes. 
+* Can I unlike? 
+  * Yes, but not dislike. 
+* Can others see my liked stories? 
+  * Yes 
+*  Where will others see stories I have liked? 
+  * Users can see other users likes on each other's profiles. 
+  * Some posts organized by likes in home / discover categories. 
+
 # Comments
+## As an authorized user, I would like to be able to comment on articles to share my opinion.
+      * Where do I leave a comment?
+      * Can i edit my comment after it is submitted?
+      * Can I delete my comment? 
+      * Can I reply to a comment?
+      * How do I see other's comments?
+      * Can I like a comment?
+      * Do I have to be logged in to leave a comment?
+      * What type of request is made when a comment is submitted?
+
+* Where do I leave a comment?
+  * Using a form at the bottom of the article.
+* Can I edit my comment after it is submitted?
+  * Yes
+* Can I delete my comment? 
+  * Yes 
+* Can I reply to a comment?
+  * Not at the moment. 
+* How do I see other user's comments?
+  * Comments are displayed at the bottom of the article. 
+* Can I like a comment?
+  * Yes
+* Do I have to be logged in to leave a comment?
+  * Yes, but logged-out viewers can read comments. 
+* What type of request is made when a comment is submitted?
+  * POST /stories/:id/comment
+
+# Followers and Feed
+## As an authorized user I want to be able to follow others and see the content they like. 
+      * How do I find people to follow? 
+      * how do i follow another user?
+      * will anyone be notified if they are followed? 
+      * are a user's followers displayed? 
+      * How does following another user affect my feed? 
+      * How do I find people to follow? 
+
+* How do I find people to follow? 
+  * Users can search for other users by exact username, for now. 
+  * Find users to follow from comments sections of articles. 
+* how do i follow another user?
+  * Usernames are links to the user's profile displaying a follow button.
+* will anyone be notified if they are followed? 
+  * No 
+* are a user's followers displayed? 
+  * Yes 
+* How does following another user affect my feed/UI? 
+  * Followed user's likes populate the discover category. 
+
+
+
 
 
   
