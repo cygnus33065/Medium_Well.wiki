@@ -55,3 +55,19 @@ Sequelize `belongsToMany` `Stories` through `storyCategories` as `categoryId` as
 | `id` | Integer | pk, not null |
 | `userId` | Integer | not Null |
 | `storyId` | Integer | not null|
+
+# `STORYCATEGORIES`
+
+| Column Name | Data Type | Details     |
+| :---:        |    :----:   |          :---: |
+| `id` | Integer | pk, not null |
+| `categoryId` | Integer | not Null |
+| `storyId` | Integer | not null|
+
+# `FOLLOWERS`
+
+| Column Name | Data Type | Details     |
+| :---:        |    :----:   |          :---: |
+| `id` | Integer | pk, not null |
+| `userId` | Integer | not Null |
+| `followerId` | Integer | not null|
