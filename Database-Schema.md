@@ -72,3 +72,11 @@
 | `id` | Integer | pk, not null |
 | `userId` | Integer | not Null |
 | `followerId` | Integer | not null|
+
+# `USERLIKEDCOMMENTS`
+
+| Column Name | Data Type | Details     |
+| :---:        |    :----:   |          :---: |
+| `id` | Integer | pk, not null |
+| `userId` | Integer | not Null |
+| `commentId` | Integer | not null|
